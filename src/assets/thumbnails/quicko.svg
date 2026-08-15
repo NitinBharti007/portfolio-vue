@@ -1,0 +1,40 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFEEE7"/>
+      <stop offset="0.48" stop-color="#FFD7C5"/>
+      <stop offset="1" stop-color="#FFB48F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="300" y1="160" x2="900" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A45"/>
+      <stop offset="1" stop-color="#FF3F72"/>
+    </linearGradient>
+    <filter id="shadow" x="180" y="90" width="840" height="650" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#8F3B25" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#background)"/>
+  <circle cx="1048" cy="100" r="210" fill="#FFFFFF" fill-opacity="0.28"/>
+  <circle cx="130" cy="716" r="240" fill="#FF5B50" fill-opacity="0.09"/>
+  <g filter="url(#shadow)">
+    <rect x="214" y="112" width="772" height="576" rx="40" fill="#FFFDFC"/>
+    <rect x="254" y="152" width="692" height="72" rx="22" fill="#FFF1EB"/>
+    <circle cx="294" cy="188" r="10" fill="#FF704D"/>
+    <rect x="326" y="176" width="180" height="24" rx="12" fill="#FFD2C2"/>
+    <rect x="802" y="168" width="104" height="40" rx="20" fill="url(#accent)"/>
+    <rect x="254" y="258" width="438" height="382" rx="30" fill="#FFF1EB"/>
+    <path d="M354 362H590L566 520H382L354 362Z" fill="url(#accent)"/>
+    <path d="M402 362C402 314.504 440.504 276 488 276C535.496 276 574 314.504 574 362" stroke="#FF704D" stroke-width="24" stroke-linecap="round"/>
+    <circle cx="414" cy="566" r="20" fill="#2B2630"/>
+    <circle cx="538" cy="566" r="20" fill="#2B2630"/>
+    <rect x="728" y="258" width="218" height="102" rx="26" fill="#2B2630"/>
+    <text x="758" y="304" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Revenue</text>
+    <text x="758" y="338" fill="#FFC5B1" font-family="Arial, sans-serif" font-size="28" font-weight="700">₹ 84,250</text>
+    <rect x="728" y="386" width="218" height="254" rx="26" fill="#FFF1EB"/>
+    <rect x="762" y="430" width="150" height="20" rx="10" fill="#FFD2C2"/>
+    <rect x="762" y="478" width="112" height="20" rx="10" fill="#FF8C67"/>
+    <rect x="762" y="526" width="136" height="20" rx="10" fill="#FFB399"/>
+    <rect x="762" y="574" width="92" height="20" rx="10" fill="#FF4B70"/>
+  </g>
+  <text x="66" y="726" fill="#5E3B39" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">SHOP · MANAGE · GROW</text>
+</svg>

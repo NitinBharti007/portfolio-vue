@@ -1,0 +1,62 @@
+export type TagVariant =
+  | "three"
+  | "websockets"
+  | "react"
+  | "redis"
+  | "gray"
+  | "html"
+  | "css"
+  | "javascript"
+  | "node"
+  | "next"
+  | "kubernetes"
+  | "postgresql"
+  | "ogl"
+  | "glsl"
+  | "mongodb"
+  | "tailwind"
+  | "redux"
+  | "stripe"
+  | "express"
+  | "vite"
+  | "supabase"
+  | "openai"
+  | "softr"
+  | "airtable"
+  | "typescript"
+  | "mux"
+  | "livekit"
+  | "shadcn"
+  | "vercel";
+
+export const tagLabels = {
+  three: "Three.js",
+  websockets: "WebSockets",
+  react: "React",
+  redis: "Redis",
+  gray: "Gray",
+  html: "HTML",
+  css: "CSS",
+  javascript: "JavaScript",
+  node: "Node.js",
+  next: "Next.js",
+  kubernetes: "Kubernetes",
+  postgresql: "PostgreSQL",
+  ogl: "OGL.js",
+  glsl: "GLSL",
+  mongodb: "MongoDB",
+  tailwind: "Tailwind CSS",
+  redux: "Redux",
+  stripe: "Stripe",
+  express: "Express",
+  vite: "Vite",
+  supabase: "Supabase",
+  openai: "OpenAI",
+  softr: "Softr",
+  airtable: "Airtable",
+  typescript: "TypeScript",
+  mux: "Mux",
+  livekit: "LiveKit",
+  shadcn: "shadcn/ui",
+  vercel: "Vercel",
+} as const satisfies Record<TagVariant, string>;

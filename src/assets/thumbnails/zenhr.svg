@@ -1,0 +1,48 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDF8FF"/>
+      <stop offset="0.52" stop-color="#B9E9F5"/>
+      <stop offset="1" stop-color="#89CBDC"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="290" y1="160" x2="900" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+    <filter id="shadow" x="160" y="80" width="880" height="670" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="24" stdDeviation="26" flood-color="#164E63" flood-opacity="0.17"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#background)"/>
+  <circle cx="1050" cy="120" r="230" fill="#FFFFFF" fill-opacity="0.22"/>
+  <circle cx="116" cy="710" r="230" fill="#0E7490" fill-opacity="0.08"/>
+  <g filter="url(#shadow)">
+    <rect x="194" y="108" width="812" height="584" rx="42" fill="#F8FDFF"/>
+    <rect x="194" y="108" width="176" height="584" rx="42" fill="#123B58"/>
+    <rect x="194" y="160" width="176" height="532" fill="#123B58"/>
+    <circle cx="282" cy="178" r="34" fill="url(#accent)"/>
+    <path d="M266 180L278 192L300 164" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="238" y="252" width="88" height="16" rx="8" fill="#B9E9F5" fill-opacity="0.72"/>
+    <rect x="238" y="304" width="108" height="16" rx="8" fill="#B9E9F5" fill-opacity="0.34"/>
+    <rect x="238" y="356" width="96" height="16" rx="8" fill="#B9E9F5" fill-opacity="0.34"/>
+    <rect x="238" y="408" width="118" height="16" rx="8" fill="#B9E9F5" fill-opacity="0.34"/>
+    <text x="414" y="172" fill="#15394F" font-family="Arial, sans-serif" font-size="28" font-weight="700">People overview</text>
+    <rect x="414" y="208" width="244" height="142" rx="28" fill="#E9F8FC"/>
+    <rect x="686" y="208" width="270" height="142" rx="28" fill="url(#accent)"/>
+    <text x="446" y="258" fill="#3F6578" font-family="Arial, sans-serif" font-size="20">Employees</text>
+    <text x="446" y="316" fill="#15394F" font-family="Arial, sans-serif" font-size="50" font-weight="700">128</text>
+    <text x="720" y="258" fill="#DDF8FF" font-family="Arial, sans-serif" font-size="20">Attendance</text>
+    <text x="720" y="316" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="50" font-weight="700">94%</text>
+    <rect x="414" y="386" width="542" height="252" rx="28" fill="#E9F8FC"/>
+    <rect x="448" y="426" width="474" height="48" rx="18" fill="#FFFFFF"/>
+    <circle cx="480" cy="450" r="15" fill="#2563EB"/>
+    <rect x="514" y="440" width="142" height="18" rx="9" fill="#B9DCE6"/>
+    <rect x="448" y="494" width="474" height="48" rx="18" fill="#FFFFFF"/>
+    <circle cx="480" cy="518" r="15" fill="#14B8A6"/>
+    <rect x="514" y="508" width="188" height="18" rx="9" fill="#B9DCE6"/>
+    <rect x="448" y="562" width="474" height="48" rx="18" fill="#FFFFFF"/>
+    <circle cx="480" cy="586" r="15" fill="#F59E0B"/>
+    <rect x="514" y="576" width="164" height="18" rx="9" fill="#B9DCE6"/>
+  </g>
+  <text x="66" y="726" fill="#123B58" fill-opacity="0.7" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">PEOPLE · PAYROLL · OPERATIONS</text>
+</svg>

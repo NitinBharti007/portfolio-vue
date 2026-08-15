@@ -1,0 +1,28 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090A18"/>
+      <stop offset="0.52" stop-color="#28164D"/>
+      <stop offset="1" stop-color="#081A34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="380" y1="190" x2="820" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4FD8"/>
+      <stop offset="0.5" stop-color="#8B5CFF"/>
+      <stop offset="1" stop-color="#42C8FF"/>
+    </linearGradient>
+    <filter id="glow" x="250" y="90" width="700" height="620" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#background)"/>
+  <circle cx="600" cy="400" r="270" fill="#7B4DFF" fill-opacity="0.18" filter="url(#glow)"/>
+  <rect x="196" y="132" width="808" height="536" rx="38" fill="#0B1020" stroke="#9F86FF" stroke-opacity="0.38" stroke-width="3"/>
+  <rect x="236" y="176" width="728" height="390" rx="26" fill="#12182D"/>
+  <path d="M524 276C524 255.9 546.1 243.6 563.2 254.2L745.3 367.7C761.4 377.7 761.4 401.1 745.3 411.1L563.2 524.6C546.1 535.2 524 522.9 524 502.8V276Z" fill="url(#accent)"/>
+  <rect x="236" y="596" width="350" height="18" rx="9" fill="#C7B9FF" fill-opacity="0.25"/>
+  <rect x="236" y="596" width="224" height="18" rx="9" fill="url(#accent)"/>
+  <circle cx="918" cy="605" r="18" fill="#FF4FD8"/>
+  <circle cx="864" cy="605" r="18" fill="#8B5CFF"/>
+  <circle cx="810" cy="605" r="18" fill="#42C8FF"/>
+  <text x="72" y="726" fill="#D7CFFF" fill-opacity="0.75" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">WATCH TOGETHER · IN SYNC</text>
+</svg>

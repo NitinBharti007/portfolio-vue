@@ -1,0 +1,31 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8FF76"/>
+      <stop offset="0.5" stop-color="#B9F665"/>
+      <stop offset="1" stop-color="#72DDA1"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="262" y1="132" x2="938" y2="668" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18221C"/>
+      <stop offset="1" stop-color="#0B120E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#background)"/>
+  <circle cx="1040" cy="112" r="210" fill="#FFFFFF" fill-opacity="0.2"/>
+  <circle cx="154" cy="690" r="250" fill="#0B120E" fill-opacity="0.08"/>
+  <rect x="262" y="104" width="676" height="592" rx="54" fill="url(#screen)" stroke="#F4FFD1" stroke-opacity="0.7" stroke-width="4"/>
+  <rect x="312" y="168" width="576" height="126" rx="28" fill="#26372B"/>
+  <text x="352" y="222" fill="#BFF96B" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">TODAY'S PLAN</text>
+  <text x="352" y="266" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">Strength &amp; Mobility</text>
+  <rect x="312" y="332" width="274" height="300" rx="28" fill="#1D2A21"/>
+  <rect x="614" y="332" width="274" height="142" rx="28" fill="#DFFF85"/>
+  <rect x="614" y="490" width="274" height="142" rx="28" fill="#26372B"/>
+  <circle cx="449" cy="457" r="72" stroke="#BFF96B" stroke-width="18"/>
+  <path d="M449 385A72 72 0 0 1 510 419" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <text x="414" y="469" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">72%</text>
+  <text x="650" y="390" fill="#172019" font-family="Arial, sans-serif" font-size="25" font-weight="700">2,140 kcal</text>
+  <text x="650" y="430" fill="#38513D" font-family="Arial, sans-serif" font-size="20">Daily nutrition</text>
+  <text x="650" y="548" fill="#BFF96B" font-family="Arial, sans-serif" font-size="25" font-weight="700">8 workouts</text>
+  <text x="650" y="588" fill="#A6B4AA" font-family="Arial, sans-serif" font-size="20">This month</text>
+  <text x="70" y="726" fill="#172019" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">FITNESS · NUTRITION · PROGRESS</text>
+</svg>
