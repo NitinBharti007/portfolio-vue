@@ -4,6 +4,7 @@ export default {
   title: "Forme Fitness",
   theme: "dark",
   tags: ["next", "react", "typescript", "supabase", "postgresql", "tailwind", "shadcn", "vercel"],
+  live: "https://forme-fitness.vercel.app",
   description:
     "Forme Fitness is a full-stack personal fitness and wellness platform currently in active development.<br/><br/>The product brings workout planning, nutrition tracking, progress monitoring, and personal fitness management into one scalable experience built for real users rather than as a UI-only prototype.",
   components: [

@@ -4,6 +4,7 @@ export default {
   title: "Quicko",
   theme: "dark",
   tags: ["react", "node", "mongodb", "redux", "tailwind", "stripe"],
+  live: "https://quicko.vercel.app",
   description:
     "Quicko is a full-stack e-commerce platform designed to deliver a complete and reliable online shopping experience.<br/><br/>The application combines customer-facing commerce flows with powerful administration tools, secure payment processing, responsive design, and scalable MERN-stack architecture.",
   components: [

@@ -4,6 +4,7 @@ export default {
   title: "Vynema",
   theme: "dark",
   tags: ["next", "typescript", "supabase", "mux", "livekit", "postgresql"],
+  live: "https://vynema.vercel.app",
   description:
     "Vynema is a production-minded real-time watch-party platform for synchronized video streaming.<br/><br/>It supports private rooms, synchronized playback, real-time chat, presence, reactions, YouTube playback, cloud-hosted video, and participant video calling across responsive desktop and mobile experiences.",
   components: [

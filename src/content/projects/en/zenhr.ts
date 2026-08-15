@@ -4,6 +4,7 @@ export default {
   title: "ZenHR",
   theme: "dark",
   tags: ["softr", "airtable"],
+  live: "https://zenhr.softr.app",
   description:
     "ZenHR is a centralized internal HR management platform created to simplify everyday people operations.<br/><br/>Built with Softr and an Airtable-backed database, it brings employee records, leave, payroll, expenses, onboarding, company policies, documents, and performance workflows into one accessible system.",
   components: [

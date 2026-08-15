@@ -41,7 +41,7 @@ const showAttribution = import.meta.env.VITE_SHOW_ATTRIBUTION !== "false";
         <Social v-if="withSocial" />
       </div>
       <div class="footer-credits">
-        <div v-if="showAttribution" class="footer-credits-item">
+        <div v-if="showAttribution" class="footer-credits-item footer-credits-attribution">
           <p>{{ t("original-concept-by") }}</p>
           <Clickable renderAs="div">
             <Link
@@ -128,7 +128,8 @@ const showAttribution = import.meta.env.VITE_SHOW_ATTRIBUTION !== "false";
     align-items: center;
     gap: var(--space-xs);
     width: 100%;
-    font-size: var(--font-size-sm);
+    font-size: var(--font-size-xs);
+    opacity: 0.72;
     text-align: center;
 
     &-item {
@@ -136,6 +137,10 @@ const showAttribution = import.meta.env.VITE_SHOW_ATTRIBUTION !== "false";
       flex-direction: row;
       align-items: center;
       gap: var(--space-xxs);
+    }
+
+    &-attribution {
+      opacity: 0.72;
     }
   }
 
